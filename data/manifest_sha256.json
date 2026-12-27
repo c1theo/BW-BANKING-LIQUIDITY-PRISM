@@ -1,0 +1,229 @@
+{
+  "benchmark": "BW-BANKING-LIQUIDITY-PRISM",
+  "files": {
+    "FRED_NFCI.csv": {
+      "source": "FRED",
+      "series_id": "NFCI",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI",
+      "bytes": 51730,
+      "sha256": "5984b72a9bb4998be3ce5184c9d2ecd239008e524fd0378cfb8d79e09e862b7a",
+      "first_valid": "1971-01-08",
+      "last_valid": "2026-12-18"
+    },
+    "FRED_ANFCI.csv": {
+      "source": "FRED",
+      "series_id": "ANFCI",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ANFCI",
+      "bytes": 51660,
+      "sha256": "32643c5e5627859aaa42510cd53c60ac6a1a2951d99a6ec7e1582c5aaa7d7039",
+      "first_valid": "1971-01-08",
+      "last_valid": "2026-12-18"
+    },
+    "FRED_DRTSCILM.csv": {
+      "source": "FRED",
+      "series_id": "DRTSCILM",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCILM",
+      "bytes": 2380,
+      "sha256": "16134e6cc6923b8fac3d02ecef12f8290fa7e6eed89e2a89e111656682b0d489",
+      "first_valid": "1990-04-01",
+      "last_valid": "2026-10-01"
+    },
+    "FRED_TOTBKCR.csv": {
+      "source": "FRED",
+      "series_id": "TOTBKCR",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TOTBKCR",
+      "bytes": 59491,
+      "sha256": "0abd9e12252db8ec6de4ee9f1f48943ce635a8a093ae09e26214affc57612094",
+      "first_valid": "1973-01-03",
+      "last_valid": "2026-12-09"
+    },
+    "FRED_DPSACBW027SBOG.csv": {
+      "source": "FRED",
+      "series_id": "DPSACBW027SBOG",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DPSACBW027SBOG",
+      "bytes": 59495,
+      "sha256": "7d2970862d8d549fa2dc3ff1442742b39e845d478c3f039b2a4ff4504e0b4223",
+      "first_valid": "1973-01-03",
+      "last_valid": "2026-12-09"
+    },
+    "FRED_BUSLOANS.csv": {
+      "source": "FRED",
+      "series_id": "BUSLOANS",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BUSLOANS",
+      "bytes": 19224,
+      "sha256": "53a4ff5cfe4b4f45198f31a1c681df2b0120eddb7277513e09d0a9405ea79671",
+      "first_valid": "1947-01-01",
+      "last_valid": "2026-11-01"
+    },
+    "FRED_BAA.csv": {
+      "source": "FRED",
+      "series_id": "BAA",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAA",
+      "bytes": 20901,
+      "sha256": "fbc4eed17b66f32488122be12b3622a486f31300f9d55ea4a1269134a94fb5b6",
+      "first_valid": "1919-01-01",
+      "last_valid": "2026-11-01"
+    },
+    "FRED_AAA.csv": {
+      "source": "FRED",
+      "series_id": "AAA",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=AAA",
+      "bytes": 20822,
+      "sha256": "0496eb93dd282998a7cea7bc83f143f99e74397703b6f774f7c6294190ef1dd4",
+      "first_valid": "1919-01-01",
+      "last_valid": "2026-11-01"
+    },
+    "FRED_GS10.csv": {
+      "source": "FRED",
+      "series_id": "GS10",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GS10",
+      "bytes": 14238,
+      "sha256": "8c689104d326b3d239b5cfd4af2c6e6843aee6f8cb50d9476447a0adeaf8157a",
+      "first_valid": "1953-04-01",
+      "last_valid": "2026-11-01"
+    },
+    "FRED_GS2.csv": {
+      "source": "FRED",
+      "series_id": "GS2",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GS2",
+      "bytes": 9774,
+      "sha256": "c95d89ea73d4d5f145cf8736f2366b112f31f1eae4e2340922fbfd5a08428a0e",
+      "first_valid": "1976-06-01",
+      "last_valid": "2026-11-01"
+    },
+    "FRED_TB3MS.csv": {
+      "source": "FRED",
+      "series_id": "TB3MS",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TB3MS",
+      "bytes": 17897,
+      "sha256": "276cea746442ecdea400333337901c0c566676a3b8e1626db2f6700ab2932f91",
+      "first_valid": "1934-01-01",
+      "last_valid": "2026-11-01"
+    },
+    "FRED_FEDFUNDS.csv": {
+      "source": "FRED",
+      "series_id": "FEDFUNDS",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+      "bytes": 13991,
+      "sha256": "7e5e2231b51b81124cf04ec3b8bb9c0fa789fa61a18d0de72560683ab8c02849",
+      "first_valid": "1954-07-01",
+      "last_valid": "2026-11-01"
+    },
+    "FRED_VIXCLS.csv": {
+      "source": "FRED",
+      "series_id": "VIXCLS",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
+      "bytes": 162445,
+      "sha256": "cf6bc2f85bd2bf7c72de47be5fd9f2a4086eebcb7ce49256d1fcb4707de0dd21",
+      "first_valid": "1990-01-02",
+      "last_valid": "2026-12-23"
+    },
+    "FRED_CPIAUCSL.csv": {
+      "source": "FRED",
+      "series_id": "CPIAUCSL",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
+      "bytes": 17801,
+      "sha256": "4e5106a77e46ea483177288858343ee0d4d121dad1db846e6176d6ea50659080",
+      "first_valid": "1947-01-01",
+      "last_valid": "2026-11-01"
+    },
+    "FRED_UNRATE.csv": {
+      "source": "FRED",
+      "series_id": "UNRATE",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
+      "bytes": 14241,
+      "sha256": "2e01edb288c3e74a52da35706133d763ec6b488b56d5edb51a0ef57fa01e7754",
+      "first_valid": "1948-01-01",
+      "last_valid": "2026-11-01"
+    },
+    "FRED_INDPRO.csv": {
+      "source": "FRED",
+      "series_id": "INDPRO",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO",
+      "bytes": 24462,
+      "sha256": "18803ae0a322197e7b0f5a4514f665a2779170a7a3ecbb67182d286d0bfbeadc",
+      "first_valid": "1919-01-01",
+      "last_valid": "2026-11-01"
+    },
+    "YAHOO_FSRBX.csv": {
+      "source": "YahooFinance_AutoAdjusted",
+      "ticker": "FSRBX",
+      "bytes": 816653,
+      "sha256": "9d74b3a0f4a40e64c96f41f096fdb2d60ffdea8c740b52cbf77bb6da69b7c81d",
+      "first_valid": "1989-01-03",
+      "last_valid": "2026-01-02"
+    },
+    "YAHOO_FIDSX.csv": {
+      "source": "YahooFinance_AutoAdjusted",
+      "ticker": "FIDSX",
+      "bytes": 818955,
+      "sha256": "a2c167574d7cb28a1508a91a7fde9c848c1e8367549c62ae617303c89a715b14",
+      "first_valid": "1989-01-03",
+      "last_valid": "2026-01-02"
+    },
+    "YAHOO_VFINX.csv": {
+      "source": "YahooFinance_AutoAdjusted",
+      "ticker": "VFINX",
+      "bytes": 785811,
+      "sha256": "09e0273beebdad041ef561ee7a536f75a1a18c6774a5da4491e68ecc436d64b5",
+      "first_valid": "1990-01-02",
+      "last_valid": "2026-01-09"
+    },
+    "YAHOO_VUSTX.csv": {
+      "source": "YahooFinance_AutoAdjusted",
+      "ticker": "VUSTX",
+      "bytes": 791120,
+      "sha256": "dbfacb09b51cd0ca1206132189f789a8310f3cf4036ed7a2dcb572f12e6d4578",
+      "first_valid": "1990-01-02",
+      "last_valid": "2026-01-09"
+    },
+    "YAHOO_VFISX.csv": {
+      "source": "YahooFinance_AutoAdjusted",
+      "ticker": "VFISX",
+      "bytes": 741030,
+      "sha256": "067a7376ef1701c9602cfa463638acaebd090eefe48cd59897ee2d6f17143689",
+      "first_valid": "1991-10-28",
+      "last_valid": "2026-01-09"
+    },
+    "YAHOO_KRE.csv": {
+      "source": "YahooFinance_AutoAdjusted",
+      "ticker": "KRE",
+      "bytes": 461056,
+      "sha256": "a1f6d987c0a6e76a1772ab249a16809723474961c922d59f4c3bca681c8b3a5f",
+      "first_valid": "2006-06-22",
+      "last_valid": "2026-01-02"
+    },
+    "YAHOO_XLF.csv": {
+      "source": "YahooFinance_AutoAdjusted",
+      "ticker": "XLF",
+      "bytes": 644576,
+      "sha256": "4b53c9a29243bd8e41e6200baf5c92c6ecaad457e73379452e9ac1021477fa11",
+      "first_valid": "1998-12-22",
+      "last_valid": "2026-01-02"
+    },
+    "YAHOO_TLT.csv": {
+      "source": "YahooFinance_AutoAdjusted",
+      "ticker": "TLT",
+      "bytes": 546216,
+      "sha256": "a298cefde47433fd83606c7a680c3767769bf2f477f2088d0ca46d5d7c72ac72",
+      "first_valid": "2002-07-30",
+      "last_valid": "2026-01-09"
+    },
+    "YAHOO_SHY.csv": {
+      "source": "YahooFinance_AutoAdjusted",
+      "ticker": "SHY",
+      "bytes": 538470,
+      "sha256": "bc6168338b98d9ce7155efe6577d17f5e105856bede52fd4b6372aa09ce47cf5",
+      "first_valid": "2002-07-30",
+      "last_valid": "2026-01-09"
+    },
+    "YAHOO_SPY.csv": {
+      "source": "YahooFinance_AutoAdjusted",
+      "ticker": "SPY",
+      "bytes": 777982,
+      "sha256": "e46534405cacae23087830cc3236819eeb8a0f0925fa58e19b3177d3b573b10a",
+      "first_valid": "1993-01-29",
+      "last_valid": "2026-01-09"
+    }
+  }
+}
